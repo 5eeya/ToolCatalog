@@ -1,0 +1,300 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/my.han/MyProjects/ToolCatalog/src/McpServer/McpServer.csproj": {}
+  },
+  "projects": {
+    "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/EmbeddingService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/EmbeddingService.csproj",
+        "projectName": "EmbeddingService",
+        "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/EmbeddingService.csproj",
+        "packagesPath": "/Users/my.han/.nuget/packages/",
+        "outputPath": "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/my.han/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/my.han/.dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/my.han/MyProjects/ToolCatalog/src/McpServer/McpServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/my.han/MyProjects/ToolCatalog/src/McpServer/McpServer.csproj",
+        "projectName": "McpServer",
+        "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/McpServer/McpServer.csproj",
+        "packagesPath": "/Users/my.han/.nuget/packages/",
+        "outputPath": "/Users/my.han/MyProjects/ToolCatalog/src/McpServer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/my.han/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/EmbeddingService.csproj": {
+                "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/EmbeddingService.csproj"
+              },
+              "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/VectorDbService.csproj": {
+                "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/VectorDbService.csproj"
+              },
+              "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/XmlParser.csproj": {
+                "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/XmlParser.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "mcpdotnet": {
+              "target": "Package",
+              "version": "[1.2.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/my.han/.dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/VectorDbService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/VectorDbService.csproj",
+        "projectName": "VectorDbService",
+        "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/VectorDbService.csproj",
+        "packagesPath": "/Users/my.han/.nuget/packages/",
+        "outputPath": "/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/my.han/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "System.Net.Http.Json": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/my.han/.dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/XmlParser.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/XmlParser.csproj",
+        "projectName": "XmlParser",
+        "projectPath": "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/XmlParser.csproj",
+        "packagesPath": "/Users/my.han/.nuget/packages/",
+        "outputPath": "/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/my.han/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/my.han/.dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

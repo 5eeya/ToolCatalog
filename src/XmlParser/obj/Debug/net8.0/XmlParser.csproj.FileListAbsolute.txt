@@ -1,0 +1,11 @@
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/bin/Debug/net8.0/XmlParser.deps.json
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/bin/Debug/net8.0/XmlParser.dll
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/bin/Debug/net8.0/XmlParser.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.GeneratedMSBuildEditorConfig.editorconfig
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.AssemblyInfoInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.AssemblyInfo.cs
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.csproj.CoreCompileInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.dll
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/refint/XmlParser.dll
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/XmlParser.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/XmlParser/obj/Debug/net8.0/ref/XmlParser.dll

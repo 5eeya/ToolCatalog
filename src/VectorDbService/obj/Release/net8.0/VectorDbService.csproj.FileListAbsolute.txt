@@ -1,0 +1,12 @@
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/bin/Release/net8.0/VectorDbService.deps.json
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/bin/Release/net8.0/VectorDbService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/bin/Release/net8.0/VectorDbService.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.csproj.AssemblyReference.cache
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.GeneratedMSBuildEditorConfig.editorconfig
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.AssemblyInfoInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.AssemblyInfo.cs
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.csproj.CoreCompileInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/refint/VectorDbService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/VectorDbService.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/VectorDbService/obj/Release/net8.0/ref/VectorDbService.dll

@@ -1,0 +1,12 @@
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/bin/Release/net8.0/EmbeddingService.deps.json
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/bin/Release/net8.0/EmbeddingService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/bin/Release/net8.0/EmbeddingService.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.csproj.AssemblyReference.cache
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.GeneratedMSBuildEditorConfig.editorconfig
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.AssemblyInfoInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.AssemblyInfo.cs
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.csproj.CoreCompileInputs.cache
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/refint/EmbeddingService.dll
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/EmbeddingService.pdb
+/Users/my.han/MyProjects/ToolCatalog/src/EmbeddingService/obj/Release/net8.0/ref/EmbeddingService.dll

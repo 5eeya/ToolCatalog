@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "bha-rag-mcp": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/src/McpServer/McpServer.csproj"
+      ],
+      "env": {
+        "Embedding__ApiKey": "sk-78a7175eaddc47168f31ae7a4aa03dc8",
+        "Embedding__Provider": "deepseek",
+        "Embedding__Endpoint": "https://api.deepseek.com/v1/embeddings",
+        "Embedding__Model": "deepseek-embedding",
+        "Supabase__BaseUrl": "https://uemyxkzivbygvznzlbwa.supabase.co",
+        "Supabase__ApiKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVlbXl4a3ppdmJ5Z3Z6bnpsYndhIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1NDgxNjE0OCwiZXhwIjoyMDcwMzkyMTQ4fQ.-f4FptgIiH1ox1s7HicmezN1g5T4M_JmRTjsPdh_m3k"
+      }
+    }
+  }
+} 

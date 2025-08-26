@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <equipment name="Rotary Steerable Tool">
+    <property name="Max Torque">500 Nm</property>
+    <property name="Diameter">8.5 inches</property>
+    <property name="Max Temperature">150°C</property>
+  </equipment>
+  <equipment name="Mud Motor">
+    <property name="Max Torque">750 Nm</property>
+    <property name="Diameter">6.75 inches</property>
+    <property name="Max Temperature">120°C</property>
+  </equipment>
+  <equipment name="Measurement While Drilling">
+    <property name="Telemetry">Pulse</property>
+    <property name="Max Pressure">20,000 psi</property>
+  </equipment>
+</root> 
